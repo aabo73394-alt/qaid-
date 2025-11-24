@@ -1,0 +1,11 @@
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\bin\Debug\المصفوفات 1.exe.config
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\bin\Debug\المصفوفات 1.exe
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\bin\Debug\المصفوفات 1.pdb
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\bin\Debug\المصفوفات 1.xml
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات 1.vbprojResolveAssemblyReference.cache
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات_1.Form1.resources
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات_1.Resources.resources
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات 1.vbproj.GenerateResource.Cache
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات 1.exe
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات 1.xml
+C:\Users\dell\Desktop\المصفوفات 1\المصفوفات 1\obj\Debug\المصفوفات 1.pdb
